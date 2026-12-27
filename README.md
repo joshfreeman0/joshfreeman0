@@ -1,16 +1,16 @@
-## Hi there 👋
+# Josh Freeman
 
-<!--
-**joshfreeman0/joshfreeman0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Art, 3D/VR worlds, and design projects from Raynham, MA.
 
-Here are some ideas to get you started:
+[**joshfreeman.org**](https://joshfreeman.org) · [**VR Virtual Tour**](https://vr.joshfreeman.org) · [**Wampum World**](https://www.wampumworld.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Public Projects
+
+- [**joshfreeman.org**](https://joshfreeman.org) ([repo](https://github.com/joshfreeman0/joshfreeman0.github.io)) — Art and design site.
+- [**vr.joshfreeman.org**](https://vr.joshfreeman.org) ([repo](https://github.com/joshfreeman0/vr-joshfreeman-org)) — Interactive 3D/VR virtual tour of joshfreeman.org.
+
+
+
+
+
+
