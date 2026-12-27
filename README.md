@@ -12,5 +12,3 @@ Art, 3D/VR worlds, and design projects from Raynham, MA.
 
 
 
-
-
